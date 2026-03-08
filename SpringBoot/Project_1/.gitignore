@@ -1,0 +1,41 @@
+# ╔══════════════════════════════════════════════════════════════════════════════╗
+# ║                              GITIGNORE                                        ║
+# ╠══════════════════════════════════════════════════════════════════════════════╣
+# ║ Files and directories Git should ignore                                       ║
+# ╚══════════════════════════════════════════════════════════════════════════════╝
+
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Compiled files
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment/secrets (NEVER commit these!)
+.env
+*.env
+application-local.yml
+application-secrets.yml
